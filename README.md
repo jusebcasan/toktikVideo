@@ -1,16 +1,49 @@
-# toktik
+# TokTikVideo
 
-A new Flutter project.
+Simulación de una vista de deslizamiento de videos en Flutter (estilo TikTok).
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🧾 Tabla de contenidos
 
-A few resources to get you started if this is your first Flutter project:
+- [Sobre el proyecto](#sobre-el-proyecto)  
+- [Características](#características)  
+- [Requisitos](#requisitos)  
+- [Instalación](#instalación)   
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Sobre el proyecto
+
+TokTikVideo es una aplicación hecha en **Flutter** que simula la experiencia de deslizar videos verticalmente (como en TikTok).  
+El objetivo principal es practicar la gestión de feeds de video, animaciones de transición y control de recursos multimedia.
+
+---
+
+## Características
+
+- Desplazamiento vertical estilo feed de video  
+- Carga y reproducción automática de videos  
+- Transiciones suaves entre videos  
+- Manejo de estados básicos (play / pause)  
+- Escalable para futuras mejoras:
+  - Carga desde una API  
+  - Funcionalidades interactivas (me gusta, comentarios, compartir)  
+  - Optimización de buffering de video  
+
+---
+
+## Requisitos
+
+- Tener instalado **Flutter SDK**  
+- Un dispositivo físico o emulador (iOS / Android)  
+- Los video los puedes poner en la carpeta assets para que aparezcan en la app. 
+- (Opcional) Editor de código (VSCode, Android Studio, etc.)
+
+---
+
+## Instalación
+
+1. Clona este repositorio:  
+   ```bash
+   git clone https://github.com/jusebcasan/toktikVideo.git
